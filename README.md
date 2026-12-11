@@ -72,6 +72,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0009-palindrome-number](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0009-palindrome-number/) | Easy |
 | [0048-rotate-image](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0048-rotate-image/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
