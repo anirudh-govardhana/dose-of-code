@@ -41,6 +41,7 @@
 | [0001-two-sum](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0001-two-sum/) | Easy |
 | [0073-set-matrix-zeroes](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0169-majority-element](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0169-majority-element/) | Easy |
+| [0205-isomorphic-strings](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0205-isomorphic-strings/) | Easy |
 | [0229-majority-element-ii](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0229-majority-element-ii/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -91,5 +92,6 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0205-isomorphic-strings](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0205-isomorphic-strings/) | Easy |
 | [0344-reverse-string](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0344-reverse-string/) | Easy |
 <!---LeetCode Topics End-->
