@@ -75,6 +75,7 @@
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0009-palindrome-number/) | Easy |
 | [0048-rotate-image](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0048-rotate-image/) | Medium |
+| [1903-largest-odd-number-in-string](https://github.com/anirudh-govardhana/dose-of-code/tree/main/1903-largest-odd-number-in-string/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -94,4 +95,9 @@
 | ------- | ------- |
 | [0205-isomorphic-strings](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0205-isomorphic-strings/) | Easy |
 | [0344-reverse-string](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0344-reverse-string/) | Easy |
+| [1903-largest-odd-number-in-string](https://github.com/anirudh-govardhana/dose-of-code/tree/main/1903-largest-odd-number-in-string/) | Easy |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1903-largest-odd-number-in-string](https://github.com/anirudh-govardhana/dose-of-code/tree/main/1903-largest-odd-number-in-string/) | Easy |
 <!---LeetCode Topics End-->
