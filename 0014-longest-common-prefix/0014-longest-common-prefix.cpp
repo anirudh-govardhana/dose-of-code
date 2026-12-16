@@ -5,7 +5,7 @@ public:
         string ans = strs[0];
         for(int i=1;i<strs.size();i++){
             int idx=0;
-            while(ans[idx]==strs[i][idx] && idx<min(ans.size(),strs[i].size())) idx++;
+            while(idx<min(ans.size(),strs[i].size()) && ans[idx]==strs[i][idx]) idx++;
             ans = ans.substr(0,idx);
             if(ans=="") return "";
         }
