@@ -49,6 +49,7 @@
 | [0053-maximum-subarray](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0053-maximum-subarray/) | Medium |
 | [0118-pascals-triangle](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0118-pascals-triangle/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0509-fibonacci-number](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0509-fibonacci-number/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -75,6 +76,7 @@
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0009-palindrome-number/) | Easy |
 | [0048-rotate-image](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0048-rotate-image/) | Medium |
+| [0509-fibonacci-number](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0509-fibonacci-number/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/anirudh-govardhana/dose-of-code/tree/main/1903-largest-odd-number-in-string/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -100,4 +102,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1903-largest-odd-number-in-string](https://github.com/anirudh-govardhana/dose-of-code/tree/main/1903-largest-odd-number-in-string/) | Easy |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0509-fibonacci-number/) | Easy |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0509-fibonacci-number/) | Easy |
 <!---LeetCode Topics End-->
