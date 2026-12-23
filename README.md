@@ -21,6 +21,7 @@
 | [0169-majority-element](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0189-rotate-array/) | Medium |
 | [0229-majority-element-ii](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0229-majority-element-ii/) | Medium |
+| [0268-missing-number](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0283-move-zeroes/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0485-max-consecutive-ones](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0485-max-consecutive-ones/) | Easy |
@@ -48,6 +49,7 @@
 | [0169-majority-element](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0169-majority-element/) | Easy |
 | [0205-isomorphic-strings](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0205-isomorphic-strings/) | Easy |
 | [0229-majority-element-ii](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0229-majority-element-ii/) | Medium |
+| [0268-missing-number](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0268-missing-number/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -79,22 +81,26 @@
 | [0088-merge-sorted-array](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0088-merge-sorted-array/) | Easy |
 | [0169-majority-element](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0229-majority-element-ii/) | Medium |
+| [0268-missing-number](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0268-missing-number/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0009-palindrome-number/) | Easy |
 | [0048-rotate-image](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0048-rotate-image/) | Medium |
 | [0189-rotate-array](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0189-rotate-array/) | Medium |
+| [0268-missing-number](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0268-missing-number/) | Easy |
 | [0509-fibonacci-number](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0509-fibonacci-number/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/anirudh-govardhana/dose-of-code/tree/main/1903-largest-odd-number-in-string/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0074-search-a-2d-matrix](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0074-search-a-2d-matrix/) | Medium |
+| [0268-missing-number](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0268-missing-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0287-find-the-duplicate-number/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0268-missing-number](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0268-missing-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0287-find-the-duplicate-number/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
