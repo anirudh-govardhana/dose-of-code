@@ -7,6 +7,7 @@
 | ------- | ------- |
 | [0001-two-sum](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0001-two-sum/) | Easy |
 | [0014-longest-common-prefix](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0014-longest-common-prefix/) | Easy |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0031-next-permutation](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0031-next-permutation/) | Medium |
 | [0048-rotate-image](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0048-rotate-image/) | Medium |
 | [0053-maximum-subarray](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0053-maximum-subarray/) | Medium |
@@ -62,6 +63,7 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0031-next-permutation](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0031-next-permutation/) | Medium |
 | [0075-sort-colors](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0088-merge-sorted-array/) | Easy |
