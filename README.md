@@ -26,6 +26,7 @@
 | [0287-find-the-duplicate-number](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0485-max-consecutive-ones](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0733-flood-fill](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0733-flood-fill/) | Easy |
+| [2149-rearrange-array-elements-by-sign](https://github.com/anirudh-govardhana/dose-of-code/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -73,6 +74,7 @@
 | [0283-move-zeroes](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0283-move-zeroes/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0344-reverse-string](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0344-reverse-string/) | Easy |
+| [2149-rearrange-array-elements-by-sign](https://github.com/anirudh-govardhana/dose-of-code/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -134,4 +136,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0169-majority-element/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2149-rearrange-array-elements-by-sign](https://github.com/anirudh-govardhana/dose-of-code/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 <!---LeetCode Topics End-->
