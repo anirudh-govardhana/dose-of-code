@@ -93,6 +93,7 @@
 | [0268-missing-number](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0268-missing-number/) | Easy |
 | [0509-fibonacci-number](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0509-fibonacci-number/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/anirudh-govardhana/dose-of-code/tree/main/1903-largest-odd-number-in-string/) | Easy |
+| [3894-traffic-signal-color](https://github.com/anirudh-govardhana/dose-of-code/tree/main/3894-traffic-signal-color/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -116,6 +117,7 @@
 | [0205-isomorphic-strings](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0205-isomorphic-strings/) | Easy |
 | [0344-reverse-string](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0344-reverse-string/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/anirudh-govardhana/dose-of-code/tree/main/1903-largest-odd-number-in-string/) | Easy |
+| [3894-traffic-signal-color](https://github.com/anirudh-govardhana/dose-of-code/tree/main/3894-traffic-signal-color/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -140,4 +142,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/anirudh-govardhana/dose-of-code/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
+| [3894-traffic-signal-color](https://github.com/anirudh-govardhana/dose-of-code/tree/main/3894-traffic-signal-color/) | Easy |
 <!---LeetCode Topics End-->
