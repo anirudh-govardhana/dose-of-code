@@ -11,6 +11,7 @@
 | [0031-next-permutation](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0031-next-permutation/) | Medium |
 | [0048-rotate-image](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0048-rotate-image/) | Medium |
 | [0053-maximum-subarray](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0053-maximum-subarray/) | Medium |
+| [0054-spiral-matrix](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0054-spiral-matrix/) | Medium |
 | [0056-merge-intervals](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0056-merge-intervals/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0074-search-a-2d-matrix/) | Medium |
@@ -39,6 +40,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0048-rotate-image](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0048-rotate-image/) | Medium |
+| [0054-spiral-matrix](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0054-spiral-matrix/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0733-flood-fill](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0733-flood-fill/) | Easy |
@@ -141,6 +143,7 @@
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0054-spiral-matrix](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0054-spiral-matrix/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/anirudh-govardhana/dose-of-code/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [3894-traffic-signal-color](https://github.com/anirudh-govardhana/dose-of-code/tree/main/3894-traffic-signal-color/) | Easy |
 <!---LeetCode Topics End-->
