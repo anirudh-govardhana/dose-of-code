@@ -6,11 +6,7 @@ public:
         for(auto s: strs){
             string sorted_word = s;
             sort(sorted_word.begin(), sorted_word.end());
-            if(mp.find(sorted_word)!=mp.end()){
-                mp[sorted_word].push_back(s);
-            }else{
-                mp[sorted_word] = {s};
-            }
+            mp[sorted_word].push_back(s);
         }
         vector<vector<string>> ans;
         for(auto it : mp){
