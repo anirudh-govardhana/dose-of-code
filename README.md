@@ -106,6 +106,7 @@
 | ------- | ------- |
 | [0074-search-a-2d-matrix](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0268-missing-number](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0268-missing-number/) | Easy |
+| [0278-first-bad-version](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0278-first-bad-version/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0287-find-the-duplicate-number/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -152,4 +153,8 @@
 | [0054-spiral-matrix](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0054-spiral-matrix/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/anirudh-govardhana/dose-of-code/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [3894-traffic-signal-color](https://github.com/anirudh-govardhana/dose-of-code/tree/main/3894-traffic-signal-color/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
