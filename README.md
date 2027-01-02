@@ -29,6 +29,7 @@
 | [0283-move-zeroes](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0283-move-zeroes/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0485-max-consecutive-ones](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0485-max-consecutive-ones/) | Easy |
+| [0493-reverse-pairs](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0493-reverse-pairs/) | Hard |
 | [0733-flood-fill](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0733-flood-fill/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/anirudh-govardhana/dose-of-code/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 ## Depth-First Search
@@ -71,6 +72,7 @@
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0053-maximum-subarray/) | Medium |
 | [0169-majority-element](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0169-majority-element/) | Easy |
+| [0493-reverse-pairs](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0493-reverse-pairs/) | Hard |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -110,6 +112,7 @@
 | [0268-missing-number](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0268-missing-number/) | Easy |
 | [0278-first-bad-version](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0278-first-bad-version/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0493-reverse-pairs](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0493-reverse-pairs/) | Hard |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -159,4 +162,24 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0278-first-bad-version](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0278-first-bad-version/) | Easy |
+## Binary Indexed Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0493-reverse-pairs](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0493-reverse-pairs/) | Hard |
+## Segment Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0493-reverse-pairs](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0493-reverse-pairs/) | Hard |
+## Merge Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0493-reverse-pairs](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0493-reverse-pairs/) | Hard |
+## Ordered Set
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0493-reverse-pairs](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0493-reverse-pairs/) | Hard |
+## Treap
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0493-reverse-pairs](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0493-reverse-pairs/) | Hard |
 <!---LeetCode Topics End-->
