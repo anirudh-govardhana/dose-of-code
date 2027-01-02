@@ -21,6 +21,7 @@
 | [0118-pascals-triangle](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0118-pascals-triangle/) | Easy |
 | [0119-pascals-triangle-ii](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0152-maximum-product-subarray](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0169-majority-element](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0189-rotate-array/) | Medium |
 | [0229-majority-element-ii](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0229-majority-element-ii/) | Medium |
@@ -63,6 +64,7 @@
 | [0118-pascals-triangle](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0118-pascals-triangle/) | Easy |
 | [0119-pascals-triangle-ii](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0152-maximum-product-subarray](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0509-fibonacci-number](https://github.com/anirudh-govardhana/dose-of-code/tree/main/0509-fibonacci-number/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
